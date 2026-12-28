@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(206, 203, 203);
+    text-align: center;
+}
+.container {
+    border: 2px solid black;
+    height: 400px;
+    width: 500px;
+    background-color: white;
+   
+    margin-left: 500px;
+    
+}
+
+.title {
+   height: 40px;
+    width: 450px;
+    margin: 25px;
+
+    background-color: blue;
+    color: white;
+}
+
+button {
+    height: 30px;
+    width: 100px;
+    background-color: purple;
+    color: white;
+}
